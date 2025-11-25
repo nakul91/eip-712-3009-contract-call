@@ -1,0 +1,18 @@
+{
+  "network": {
+    "name": "baseSepolia",
+    "chainId": "84532"
+  },
+  "deployer": "0x0979956BF2968F1a3F736375D534615261859057",
+  "contracts": {
+    "SimpleNFT": "0x7754bD5B3a106B8c04362a08Cfa86e314E8b9ED5",
+    "VaultManager": "0x7aa760C27C9cE4A1Af0885408be4969fA652ec6a",
+    "USDC": "0x036CbD53842c5426634e7929541eC2318f3dCF7e"
+  },
+  "testData": {
+    "nftId": 1,
+    "debt": "1",
+    "owner": "0x0979956BF2968F1a3F736375D534615261859057",
+    "nonce": "0"
+  }
+}
